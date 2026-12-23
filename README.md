@@ -80,7 +80,9 @@ credential is needed for the public Git dependency.
 The Roastbook app is the reference design. `foundation.css` supplies its Hanken
 body text, Bricolage headings, paper textures and reduced-motion defaults.
 `tailwind.css` includes these foundations for React consumers; the Astro layout
-loads the same file. Consumers own document scrolling and content layout.
+loads the same file. `tailwind.css` does not load font files: React consumers
+self-host the fonts or import `google-fonts.css`, which requests them from
+Google. The Astro layout imports `google-fonts.css`. Consumers own document scrolling and content layout.
 
 Native Astro controls follow the shared Button, Input and Card treatments.
 When changing those treatments, update the Astro adapter in the same change.

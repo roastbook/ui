@@ -19,7 +19,8 @@
     "./astro/tokens.css": "./src/astro/tokens.css",
     "./sites": "./src/astro/sites.ts",
     "./assets/*": "./assets/*",
-    "./foundation.css": "./src/styles/foundation.css"
+    "./foundation.css": "./src/styles/foundation.css",
+    "./google-fonts.css": "./src/styles/google-fonts.css"
   },
   "files": [
     "src",
